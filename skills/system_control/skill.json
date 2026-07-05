@@ -1,0 +1,6 @@
+{
+  "name": "system_control",
+  "intents": ["SYSTEM_CONTROL", "LOCAL_COMMAND"],
+  "offline": true,
+  "permissions": ["execute_command", "open_app"]
+}

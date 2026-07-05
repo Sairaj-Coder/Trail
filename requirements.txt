@@ -1,0 +1,16 @@
+faiss-cpu
+faster-whisper
+numpy
+ollama
+PyAudio
+pvporcupine
+pyautogui
+pyttsx3
+pyyaml
+sentence-transformers
+sounddevice
+TTS
+transformers
+duckduckgo-search
+httpx
+PyQt6

@@ -1,0 +1,6 @@
+{
+  "name": "knowledge_retrieval",
+  "intents": ["LOCAL_KNOWLEDGE_SEARCH", "PERSONAL_MEMORY"],
+  "offline": true,
+  "permissions": ["read_memory", "read_documents"]
+}

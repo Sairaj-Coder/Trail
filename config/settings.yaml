@@ -1,0 +1,44 @@
+debug: false
+assistant_name: "Jarvis"
+personality: "calm, precise, private, and lightly conversational"
+
+allow_network: true
+online_timeout_seconds: 8
+latency_budget: "fast"
+online_model: "gpt-4.1-mini"
+openai_api_key_env: "OPENAI_API_KEY"
+
+ollama_host: "http://localhost:11434"
+ollama_model: "mistral"
+offline_model_temperature: 0.2
+
+database_path: "database/jarvis.sqlite3"
+vector_index_path: "database/memory.index"
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+max_memory_results: 6
+max_search_results: 5
+
+wake_word: "jarvis"
+whisper_model: "base.en"
+whisper_compute_type: "int8"
+text_input_fallback: true
+tts_enabled: true
+tts_engine: "pyttsx3"
+
+require_confirmation: true
+permission_timeout_seconds: 25
+auto_approve_trusted: false
+allowed_apps:
+  vscode: "code"
+  chrome: "chrome"
+safe_shell_allowlist:
+  - dir
+  - echo
+  - python
+  - pip
+  - where
+  - whoami
+
+remote_enabled: false
+remote_bind_host: "127.0.0.1"
+remote_bind_port: 8765

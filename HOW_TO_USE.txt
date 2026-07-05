@@ -1,0 +1,56 @@
+JARVIS - HOW TO START AND USE
+
+1. Open PowerShell in this folder:
+   f:\jarvis
+
+2. Create and activate a virtual environment:
+   python -m venv .venv
+   .venv\Scripts\activate
+
+3. Install dependencies:
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+
+4. Start the local offline model with Ollama in a separate terminal:
+   ollama serve
+   ollama pull mistral
+
+5. Optional: enable the online brain with an API key:
+   set OPENAI_API_KEY=your_api_key
+
+6. Start Jarvis:
+   python main.py --config config/settings.yaml
+
+HOW TO USE IT
+
+- The current version starts in text input mode.
+- Type your request after the prompt appears.
+- Jarvis will reply in text and can also speak through TTS if available.
+
+EXAMPLE COMMANDS
+
+- open vscode
+- open chrome
+- run python --version
+- search latest AI news
+- remember that I prefer short technical answers
+
+IMPORTANT SETTINGS
+
+Edit this file if you want to change behavior:
+   config\settings.yaml
+
+Useful settings:
+- allow_network: turn online mode on or off
+- ollama_model: choose the local model
+- online_model: choose the cloud model
+- allowed_apps: apps Jarvis can open
+- safe_shell_allowlist: commands Jarvis can run
+- require_confirmation: ask before actions
+
+NOTES
+
+- If Ollama is not running, Jarvis will still start but the offline LLM reply will be limited.
+- If no API key is set, the online brain will stay disabled.
+- The database will be created automatically in:
+  database\jarvis.sqlite3
